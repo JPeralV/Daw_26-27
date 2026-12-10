@@ -1,0 +1,110 @@
+*{
+    box-sizing: border-box;
+}
+    body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color: #f0f3ef;
+    margin: 0;
+    }
+    section{
+        background-color: white;
+        padding: 15px;
+        margin-bottom: 15px;
+    }
+    h2{
+        align-self: center;
+        color: #234c39;
+    }
+
+header{
+    background-color: #234c39;
+    color: white;
+    text-align: center;
+    padding: 10px;
+     ul{
+        display: flex;
+        align-items: center;
+        gap: 15px;
+       list-style: none;
+        padding: 0;
+    }
+    a{
+        color: white;
+        text-decoration: none;
+        a:hover{
+            text-decoration: underline;
+        }
+    }
+
+}
+
+.cabecera{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    img{
+        width: 80px;
+
+    }
+    
+   
+}
+
+#actividades{
+    display: grid;
+  grid-auto-columns: repeat(3, minmax(220px, 1fr));
+    gap: 15px;
+    .tarjeta{
+        border: solid, 1px, #ccc;
+        padding: 10px;
+        text-align: center;
+    }
+    img{
+        width: 100%;
+    }
+}
+
+.tarifas{
+    table{
+        width: 100%;
+        border-collapse: collapse;
+        text-align: center;
+        tr:nth-child(even){
+            background-color:#e6eee7 ;
+        }
+    }
+    td{
+        padding: 8px;
+        border: #333 solid 1px;
+    }
+    th{
+        background-color: #47765b;
+        color: white;
+        
+    }
+}
+
+#reservas{
+    .campo{
+        margin-bottom: 10px;
+    }
+    label{
+        width: 100%;
+        padding: 5px;
+    }
+    input{
+        text-align: center;
+    }
+    
+}
+
+footer{
+    background-color:#234c39 ;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    img{
+        width: 30px;
+    }
+}

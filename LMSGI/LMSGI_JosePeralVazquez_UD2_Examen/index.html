@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" author="José Peral Vázquez" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./estilos.css">
+    <title>Aventura Outdoor</title>
+</head>
+<body>
+    <header>
+        <div class ="cabecera">
+            <img src="./imagenes/logo.png" alt="Logo empresa de eventos al aire libre Aventuras Outdoor">
+            <h1>Aventura Outdoor</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="">Inicio</a></li>
+                <li><a href="">Actividades</a></li>
+                <li><a href="">Tarifas</a></li>
+                <li><a href="">Reservas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio">
+            <h2>Descubre nuestro centro</h2>
+            <p>Disfruta de la naturaleza con nuestras actividades al aire libre.</p>
+            <ul>
+                <li>Monitores especializados.</li>
+                <li>Material incluido.</li>
+                <li>Actividades para distintos niveles.</li>
+            </ul>
+        </section>
+
+        <section id="actividades">
+            <h2>Nuestras actividades</h2>
+            <div class="galeria">
+                <div class="tarjeta">
+                    <img src="./imagenes/senderismo.png" alt="Imagen de muestra actividad: senderismo">
+                    <h3>Senderismo</h3>
+                    <p>Descubre rutas entre montañas.</p>
+                </div>
+                <div class="tarjeta">
+                    <img src="./imagenes/kayak.png" alt="Imagen de muestra actividad: kayak">
+                    <h3>Kayak</h3>
+                    <p>Explora paisajes desde el agua.</p>
+                </div>
+                <div class="tarjeta">
+                    <img src="./imagenes/escalada.png" alt="Imagen de muestra actividad: escalada">
+                    <h3>Escalada</h3>
+                    <p>Conoce el mundo de la escalada.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tarifas">
+            <h2>Horarios y tarifas</h2>
+            <table>
+                <thead>
+                    <th>Actividad</th>
+                    <th>Horario</th>
+                    <th>Precio</th>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Senderismo</td>
+                        <td>09:00</td>
+                        <td>15€</td>
+                    </tr>
+                     <tr>
+                        <td>Kayak</td>
+                        <td>11:00</td>
+                        <td>25€</td>
+                    </tr>
+                     <tr>
+                        <td>Escalada</td>
+                        <td>16:00</td>
+                        <td>30€</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="reservas">
+            <h2>Reserva tu actividad</h2>
+            <form action="">
+                <fieldset>
+                    <legend>Datos de reserva</legend>
+                    <div class="campo" >
+                        <label for="Nombre">Nombre</label>
+                        <input type="text">
+                    </div>
+                     <div class="campo" >
+                        <label for="Email">Correo electronico</label>
+                        <input type="email">
+                    </div>
+                     <div class="campo" >
+                        <label for="Actividades">Actividad</label>
+                        
+
+                            <datalist id="Actividades">
+                                <option value="Senderismo">
+                                <option value="Kayak">
+                                <option value="Escalada">
+                            </datalist>
+                            <input list="Actividades" name="Actividades" id="Actividades">
+                    </div>
+
+                     <div class="campo" >
+                        <label for="Participantes">Participantes</label>
+                        <input type="number">
+                    </div>
+                </fieldset>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy;Aventura Outdoor</p>
+        <a href=""><img src="./imagenes/instagram.png" alt="Logo instagram"></a>
+    </footer>
+
+</body>
+</html>
