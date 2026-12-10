@@ -1,0 +1,256 @@
+* {
+    box-sizing: border-box;
+
+} 
+html,body{
+    height:100%; 
+}
+
+
+.header {
+    background-color: hsl(24, 77%, 55%);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+}
+
+header h1{
+    text-align: center;
+    margin-bottom: 10px;
+    color: white;
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    flex-direction: column;
+    display: flex;
+}
+main{
+    padding:20px;
+    background:#f9f5f5;
+}
+
+    nav {
+    background-color: #f05d02;
+    text-align: center;
+
+}
+nav,li,a {
+    display: flex;
+    color: white;
+    text-align: center;
+    padding: 3px 37px;
+    text-decoration: none;
+    display: inline-block;
+}
+.logo-container {
+    width:30%;
+    height: 200px;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+}
+img {
+    width: 65%;
+    height: auto;
+    margin: 20px 10px;
+    text-align: center;
+    padding: 10px;
+    
+}
+
+
+
+#contenido-principal {
+    padding: 2rem;
+    flex-grow: 1;           /*IMPORTANTE para "empujar" al footer hacia abajo*/
+    display: flex;          /* Convierto al main como contenedor flexible */
+    flex-direction: column;
+    gap: 0rem;
+}
+
+.productos{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 10px;
+    
+}
+
+
+.producto {
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    border: 1px solid #c4c4c4;
+}
+
+.precio{
+    color: #ff0000;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.precio-antiguo{
+    color: #6d6d6d;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: line-through;
+    text-align: center;
+}
+
+.precio-nuevo {
+    color: #ff0000;
+    font-size: 18px;
+    font-weight: bold;
+
+}
+
+h3{
+    text-align: center;
+}
+
+p {
+    margin: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: center
+}
+
+footer {
+    background-color: #ff6600;
+    color: white;
+    text-align: center;
+    padding: 0px;
+    margin-top: auto; /* IMPORTANTE para "empujar" al footer hacia abajo */  
+}
+
+    .contenedor-formulario{
+    gap: 30px;
+    max-width: 550px;
+    margin: 40px auto;
+    border: 1px solid #ccc;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: justify;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+
+    }
+
+.botones button{
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    margin: 5px;
+    border-radius: 5px;
+}
+
+.botones{
+    text-align: center;
+    margin-top: 20px;
+
+
+}
+
+.contenedor-formulario h2{
+    text-align: center;
+    color: #ff6600;
+
+}
+
+.formulario-cv {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+}
+
+.formulario-cv label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.formulario-cv input{
+    width: 100%;
+    padding: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+video {
+    display: block;
+    margin: 20px auto;
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin: 20px 40px;
+}
+
+.contenedor-multimedia {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+}
+.contenedor-multimedia iframe{
+    width: 45%px;
+    height: 300px;
+    }
+
+.contenedor-multimedia video{
+width: 45%;
+height: 350px;
+
+}
+
+iframe,video {
+    display: block;
+    margin:auto;
+}
+
+
+.hermana-esperanza {
+    text-align: center;
+}
+
+.hermana-esperanza img {
+    width: 250px;
+    height: auto;
+}
+
+audio {
+    display: block;
+    margin: 20px auto;
+}
+
+.Actividades h2{
+    text-align: center;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    border: 1px solid #c4c4c4;
+    border-radius: 5%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    
+}
+
+table th, table td{
+    border: 1px solid #c4c4c4;
+    padding: 10px;
+    text-align: center;
+}
+
+thead{
+    background-color: #ff6600;
+    color: white;
+}
